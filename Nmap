@@ -1,0 +1,41 @@
+Scanning a Single IP---->nmap 172.105.33.179
+Scanning a Local host---->nmap 127.0.0.1
+Scanning a host---------->nmap www.google.com
+Scanning Multiple hosts--->nmap 192.168.0.1 192.168.0.2 192.168.0.3
+=>Use the * wildcard to scan an entire subnet at once
+nmap 192.168.0.*
+nmap 192.168.0.1,2,3
+Scanning a range of IPs---->nmap 172.105.33.179-200
+Excluding Hosts-------->nmap 192.168.0.* --exclude 192.168.0.2
+
+------------------------------------------
+Scan to Find out OS Information
+-------------------------------------------
+nmap -A 192.168.0.1---->A=Aggresive
+nmap -v 192.168.0.1--> Version detection,
+nmap -O 192.168.0.1-->OS detection (-O),
+nmap –sn 192.168.1.1 - only host discovery
+script scanning (-sC),traceroute (–traceroute)
+
+nmap -sS 192.168.1.1 – TCP syn port scan
+nmap -sT 192.168.1.1 – TCP connect port scan
+nmap -sA 192.168.1.1 – TCP connect ack port scan
+nmap –sU 192.168.1.1 - UDP port scan
+Port Specification
+nmap -p 1-30 192.168.1.1 - specify a port or port range
+nmap -p- 192.168.1.1 - scan all ports
+nmap -F 192.168.1.1 - fast port scan
+Service Version and OS Detection
+nmap -sV 192.168.1.1 - detect the version of services running
+nmap -A 192.168.1.1 - aggressive scan
+nmap -O 192.168.1.1 - detect the operating system of the target
+----------Timing and Performance-------------
+nmap -T0 192.168.1.1 - paranoid IDS evasion
+nmap -T1 192.168.1.1 - paranoid IDS evasion
+nmap -T2 192.168.1.1 - polite IDS evasion
+nmap -T3 192.168.1.1 - normal IDS evasion
+
+-iL	nmap -iL targets.txt	Scan targets from a file
+-iR	nmap -iR 100	Scan 100 random hosts
+-exclude	nmap -exclude 192.168.1.1--->	Exclude listed hosts
+nmap 192.168.1.1 -sW	----->TCP Window port scan
