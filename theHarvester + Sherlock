@@ -78,6 +78,18 @@ Explanation:
 -l 50 → Show only 50 results.
 -b crtsh → Use CRT.sh as the source.
 
+----------------------------------------------------------------
+Sherlock
+-------------------------------------------
+Sherlock--->Passive Digital Footprinting
+--->OSINT(Open source Intelligence)
+--->Used to search for publicly available social media accounts associated with a particular username.
+
+sherlock livewirenbs --site Instagram    
+sherlock livewire --output shiny.txt
+ls                     
+cat shiny.txt 
+
 9. Save Report
 	theHarvester -d meesho.com -b crtsh -f report.html
 Explanation:
