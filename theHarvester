@@ -1,0 +1,84 @@
+THEHARVESTER
+•	which theHarvester-->Checking process(Installed or not)
+•	apt update----->Update packages
+•	apt install theHarvester -y(To install)
+•	theHarvester -h(-h-->help)
+Syntax:
+theHarvester:
+which theHarvester-->Checking process(Installed or not)
+apt update----->Update packages
+apt install theHarvester -y(To install)
+theHarvester -h(-h-->help)
+
+Example:
+theHarvester -d livewire.com -l 20 -b bing
+
+
+| Letter | Meaning         | Example                                              |
+| ------ | --------------- | ---------------------------------------------------- |
+| `-d`   | Domain          | `theHarvester -d meesho.com -b crtsh`                |
+| `-b`   | Source          | `theHarvester -d meesho.com -b yahoo`                |
+| `-l`   | Limit results   | `theHarvester -d meesho.com -l 50 -b crtsh`          |
+| `-f`   | Save file       | `theHarvester -d meesho.com -b crtsh -f report.html` |
+| `-n`   | DNS lookup      | `theHarvester -d meesho.com -n -b crtsh`             |
+| `-c`   | DNS brute force | `theHarvester -d meesho.com -c -b crtsh`             |
+| `-a`   | All sources     | `theHarvester -d meesho.com -b all`                  |
+| `-h`   | Help menu       | `theHarvester -h`                                    |
+
+TheHarvester Commands with Search Engine Explanation
+
+1. DuckDuckGo
+	theHarvester -d meesho.com -b duckduckgo
+Explanation:
+•	Searches information from DuckDuckGo.
+•	Finds emails, hosts, and public information.
+
+2. Yahoo
+	theHarvester -d meesho.com -b yahoo
+Explanation:
+•	Uses Yahoo Search Engine.
+•	Collects publicly available information related to the domain.
+
+3. CRT.sh
+	theHarvester -d meesho.com -b crtsh
+Explanation:
+•	Searches SSL/TLS certificate records.
+•	Finds subdomains and hosts.
+•	Example Output:
+•	mail.meesho.com
+•	api.meesho.com
+
+4. RapidDNS
+	theHarvester -d meesho.com -b rapiddns
+Explanation:
+•	Searches DNS databases.
+•	Finds subdomains and DNS records.
+
+5. HackerTarget
+	theHarvester -d meesho.com -b hackertarget
+Explanation:
+•	Collects DNS and host information.
+•	Useful for footprinting.
+
+6. OTX (AlienVault Open Threat Exchange)
+	theHarvester -d meesho.com -b otx
+Explanation:
+•	Uses threat intelligence data.
+•	Finds hosts and domains related to the target.
+
+7. All Sources
+	theHarvester -d meesho.com -b all
+Explanation:
+•	Searches all supported sources.
+•	Gives maximum results.
+
+8. Limit Results
+	theHarvester -d meesho.com -l 50 -b crtsh
+Explanation:
+-l 50 → Show only 50 results.
+-b crtsh → Use CRT.sh as the source.
+
+9. Save Report
+	theHarvester -d meesho.com -b crtsh -f report.html
+Explanation:
+•	Saves the output in an HTML file.
