@@ -1,0 +1,60 @@
+Scanning Network:
+
+One of the components of Intelligence gathering
+Used for identifying Live hosts ,Open ports and IP address
+Discover operating systems, system architecture and services
+running on hosts
+Discover vulnerabilities in live hosts
+Check for open ports
+
+Port Scanning
+Used to determine the port status and services of the target
+There are three types of ports,
+
+1. Well 1. Well-Known Ports [0 Ports [0-1023]
+
+-->Assigned by Internet Assigned Number Authority [IANA]
+-->Used by system process
+-->Programs executed by privileged users
+
+eg.: port 80 for HTTP
+
+2. Registered Ports[1024-49151]
+
+a. Listened by IANA
+b. Ordinary users executed programs
+eg.: 1723/tcp for Point to point tunneling [PPTP] Point to point tunneling [PPTP]
+
+3. Dynamic ports[49152-65535]
+a. Used by any process or user
+b. Unrestricted
+eg.: Ranges for Linux - 32768 to 61000
+
+Tool: TCPdump
+Command-line network packet analyzer used to capture and analyse network traffic passing through computer networks interface.
+
+sudo apt install tcpdump -y             
+tcpdump --version
+ip a    
+sudo tcpdump -D            
+sudo tcpdump   
+sudo tcpdump tcp
+sudo tcpdump udp
+sudo tcpdump icmp
+sudo tcpdump host 192.168.1.2
+sudo tcpdump -i eth0(Live ethernet port)
+sudo tcpdump -i eth0 -w capture.pcap(Save)
+sudo tcpdump -r capture.pcap(Read)
+sudo tcpdump -i any(Start packet capture)
+
+Hping 3
+Used for network scanning and packet crafting
+Used for network security auditing and firewall testing
+
+sudo apt install hping3    
+hping3 --version                      
+sudo hping3 -1 8.8.8.8 [-1=ICMP mode]
+sudo hping3 -S -p 80 192.168.1.10(-S=TCP SYN packet,-p=Port)
+sudo hping3 -2 -p 53 192.168.1.10(-2=UDP)
+sudo hping3 -1 -c 4 192.168.1.10(-c=Count)
+sudo hping3 --traceroute -S -p 80 example.com
