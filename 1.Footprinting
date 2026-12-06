@@ -1,0 +1,75 @@
+1.Search engines:
+Google Hacking Database [GHDB]
+Site - games site: www.juggyboy.com
+Allinurl - allinurl: Google career
+Inurl - inurl: copy site: www.google.com
+Allintitle - allintitle: detect malware
+Intitle - intitle:help
+Inanchor - inanchor:Norton
+Allinanchor - allinanchor:best cloud service
+Cache - cache: www.eff.org
+Link - link:www.googleguide.com
+Related -related:www.microsoft.com
+Info - info: gothotel.com
+
+2.Website footprinting
+1.WHOIS,GoDaddy
+2.Ican Lookup
+3.whatsmydns
+
+
+3.Dns Footprint-->mxtoolbox
+
+4.Network Footprinting:
+ping,traceroute, 
+nmap -sn 192.168.1.20(Live host)
+nmap -sV 192.168.2.1(Identify services)
+sudo netdiscover (host devices)
+
+5.Email Footprinting--->theHarvester
+
+6.Social Engineering
+Eavesdropping:(Secret listen)
+Secret listening to someone else's private conversations to collect confedential information.
+Eg:
+Passwords
+OTP
+Bank details
+
+Shoulder surfing:(Secret watch)
+An attacker watches someone sensitive information over their shoulder
+Eg:
+ATM pin
+Password
+Unlock pattern
+
+Dumpster diving(Searching discarded items)
+The process of searching through documents,pappers,storage devices or other waste.
+Eg:
+Company reports
+Customer details
+Employee contact list 
+
+7.Digital Footprinting:
+Trail of data you leave behind using internet
+ 
+4 types:
+->Active(Email, social media)
+->Passive(Browsing history, location tags)
+->Positive(Professional achievements, Community)
+->Negative(Negative reviews, Unprofessional behaviour)
+
+recon-ng:(Host)
+Open-Source Reconnaissance Tool Recon-ng
+Recon-ng is a web based open-source reconnaissance tool
+Extracts information about the target organization and its
+personnel
+
+Sherlock--->Passive Digital Footprinting
+--->OSINT(Open source Intelligence)
+--->Used to search for publicly available social media accounts associated with a particular username.
+
+sherlock livewirenbs --site Instagram    
+sherlock livewire --output shiny.txt
+ls                     
+cat shiny.txt  
