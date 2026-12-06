@@ -1,0 +1,52 @@
+$ recon-ng         
+
+[recon-ng][default] > help
+
+[recon-ng][default] > marketplace install all
+
+[recon-ng][default] > workspaces recon-cars
+
+[recon-ng][default] > workspaces create recon-cars
+
+[recon-ng][recon-cars] > marketplace search ssl
+
+[recon-ng][recon-cars] > workspaces remove recon-cars
+
+----------------------------DB-----------------
+[recon-ng][default] > db schema
+
+[recon-ng][default] > workspaces create recon-cars
+
+[recon-ng][recon-cars] > db schema
+
+[recon-ng][recon-cars] > db insert domains
+domain (TEXT): testla.com
+
+[recon-ng][recon-cars] > show domains
+
+----------------------------Using Modules----------------------------
+[recon-ng][recon-cars] > modules search hack
+
+[recon-ng][recon-cars] > modules load recon/domains-hosts/hackertarget
+[recon-ng][recon-cars][hackertarget] > info
+
+[recon-ng][recon-cars][hackertarget] > options list
+
+[recon-ng][recon-cars][hackertarget] > options set source default
+SOURCE => default
+[recon-ng][recon-cars][hackertarget] > run
+
+[recon-ng][recon-cars][hackertarget] > options unset source 
+
+[recon-ng][recon-cars][hackertarget] > options set source testla.com
+SOURCE => testla.com
+[recon-ng][recon-cars][hackertarget] > run
+
+-----------------------------File Path-----------------------------------
+[recon-ng][recon-cars][hackertarget] > options set SOURCE /home/kali/Desktop/demo.txt
+SOURCE => /home/kali/Desktop/demo.txt
+[recon-ng][recon-cars][hackertarget] > run
+------------------------------Sql-----------------------------------------------------
+[recon-ng][recon-cars][hackertarget] > options set SOURCE query select domain from domains where rowid=1
+SOURCE => query select domain from domains where rowid=1
+[recon-ng][recon-cars][hackertarget] > run
